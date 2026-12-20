@@ -1,0 +1,257 @@
+[
+  {
+    "evidence_id": "E001",
+    "title": "What is the normal wound bed temperature? A scoping review and new hypothesis",
+    "year": 2021,
+    "type": "scoping_review",
+    "population": "慢性伤口；具体测量条件需按原研究判断",
+    "scenario": [
+      "absolute_temperature",
+      "wound_bed"
+    ],
+    "verified_excerpt": "慢性非感染伤口床 30.2–33.0°C 为综述提出的参考范围/假说，不应当作通用诊断界值。",
+    "threshold": {
+      "metric": "wound_bed_temperature",
+      "range_c": [
+        30.2,
+        33.0
+      ]
+    },
+    "source_url": "https://aka.doubaocdn.com/l/Ta0ZUXXgVH",
+    "review_status": "project_verified",
+    "reviewed_at": "2026-11-22"
+  },
+  {
+    "evidence_id": "E002",
+    "title": "Is my wound infected? A study of thermal asymmetry and bacterial fluorescence",
+    "year": 2023,
+    "type": "diagnostic_cohort",
+    "population": "该研究纳入的慢性创口人群，不能直接外推至所有急性伤口",
+    "scenario": [
+      "thermal_asymmetry",
+      "infection_screening"
+    ],
+    "verified_excerpt": "研究采用创周热不对称 ≥2.55°C 区分感染与非感染伤口，报告敏感度 100%、特异度 64%；温度不能替代病原学。",
+    "threshold": {
+      "metric": "periwound_thermal_asymmetry",
+      "operator": ">=",
+      "value_c": 2.55
+    },
+    "source_url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2023.1165281/pdf",
+    "review_status": "project_verified",
+    "reviewed_at": "2026-11-22"
+  },
+  {
+    "evidence_id": "E003",
+    "title": "Preventing Diabetic Foot Ulcer Recurrence in High-Risk Patients",
+    "year": 2007,
+    "type": "randomized_controlled_trial",
+    "population": "糖尿病足溃疡复发高风险人群；居家双侧对应位点测温",
+    "scenario": [
+      "diabetic_foot",
+      "repeat_monitoring"
+    ],
+    "verified_excerpt": "双侧对应位点温差 >2.2°C 用于触发预警并调整活动；该阈值不是所有创口类型的通用感染诊断阈值。",
+    "threshold": {
+      "metric": "contralateral_site_delta",
+      "operator": ">",
+      "value_c": 2.2
+    },
+    "source_url": "http://secureservercdn.net/184.168.47.225/38d.2c6.myftpupload.com/wp-content/uploads/2015/07/Preventing-Diabetic-Foot-Ulcer-Diabetes-Care-2007.pdf",
+    "review_status": "project_verified",
+    "reviewed_at": "2026-11-22"
+  },
+  {
+    "evidence_id": "E004",
+    "title": "Single versus repeated temperature assessment and screening limitations",
+    "year": 2024,
+    "type": "clinical_evidence_summary",
+    "population": "温度监测相关研究人群，具体口径见原文",
+    "scenario": [
+      "repeat_measurement",
+      "false_positive"
+    ],
+    "verified_excerpt": "单次温度筛查存在假阳性，重复测量和趋势确认优于单次读数；本项目用其支持复测建议而非确诊。",
+    "threshold": null,
+    "source_url": "https://www.ovid.com/journals/jlex/abstract/10.1177/15347346211062719",
+    "review_status": "project_verified",
+    "reviewed_at": "2026-11-22"
+  },
+  {
+    "evidence_id": "E005",
+    "title": "Efficacy of at home monitoring of foot temperature for risk reduction of diabetes-related foot ulcer: A meta-analysis",
+    "year": 2022,
+    "type": "meta_analysis",
+    "population": "IWGDF 风险 2–3 级糖尿病患者；5 项 RCT 共 772 人，居家每日手持红外测温（每足 ≥6 位点）",
+    "scenario": [
+      "diabetic_foot",
+      "repeat_monitoring",
+      "prevention"
+    ],
+    "verified_excerpt": "5 项 RCT 荟萃分析（n=772）：居家每日足温监测并在热点（双侧对应位点温差 >2.2°C 连续两天）时减少活动，可降低糖尿病足溃疡发生风险，RR 0.51（95%CI 0.31–0.84）；GRADE 证据确定性为低，3 项试验偏倚风险高，结论需大型试验进一步确认。",
+    "threshold": {
+      "metric": "contralateral_site_delta",
+      "operator": ">",
+      "value_c": 2.2
+    },
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35605998/",
+    "review_status": "project_verified",
+    "reviewed_at": "2026-11-27"
+  },
+  {
+    "evidence_id": "E006",
+    "title": "Effectiveness of at-home skin temperature monitoring in reducing the incidence of foot ulcer recurrence in people with diabetes: a multicenter randomized controlled trial (DIATEMP)",
+    "year": 2021,
+    "type": "randomized_controlled_trial",
+    "population": "荷兰多中心；糖尿病合并周围神经病变、4 年内足溃疡史或 Charcot 足，n=304，随访 18 个月",
+    "scenario": [
+      "diabetic_foot",
+      "repeat_monitoring",
+      "prevention",
+      "adherence"
+    ],
+    "verified_excerpt": "DIATEMP 多中心 RCT：主要终点（测量位点及邻近处溃疡复发）29.1% vs 37.3%，RR 0.782（95%CI 0.566–1.080），未达显著；任意足部位复发 RR 0.760（0.579–0.997，p=0.046）；发现热点后实际减少活动的参与者复发显著更少（RR 0.336，0.114–0.986）。提示测温本身不够，发现热点后减少活动并就诊才是起效环节。",
+    "threshold": {
+      "metric": "contralateral_site_delta",
+      "operator": ">",
+      "value_c": 2.2
+    },
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34493496/",
+    "review_status": "project_verified",
+    "reviewed_at": "2026-11-27"
+  },
+  {
+    "evidence_id": "E007",
+    "title": "Home Monitoring of Foot Skin Temperatures to Prevent Ulceration",
+    "year": 2004,
+    "type": "randomized_controlled_trial",
+    "population": "85 例糖尿病足高危患者（神经病变+足畸形或既往溃疡/截肢史），随访 6 个月",
+    "scenario": [
+      "diabetic_foot",
+      "repeat_monitoring",
+      "prevention"
+    ],
+    "verified_excerpt": "强化组（n=44）在标准治疗基础上每日早晚用手持红外测温仪测足底温度，对侧对应位点温差 >4°F（≈2.2°C）时减少活动并联系研究护士；足并发症发生率 2% vs 标准组 20%（P=0.01，OR 10.3，95%CI 1.2–85.3）。样本小、置信区间宽，为早期单中心证据。",
+    "threshold": {
+      "metric": "contralateral_site_delta",
+      "operator": ">",
+      "value_c": 2.2
+    },
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/15504999/",
+    "review_status": "project_verified",
+    "reviewed_at": "2026-11-27"
+  },
+  {
+    "evidence_id": "E008",
+    "title": "Guidelines on the prevention of foot ulcers in persons with diabetes (IWGDF 2023 update)",
+    "year": 2024,
+    "type": "clinical_guideline",
+    "population": "存在保护性感觉丧失或外周动脉疾病的糖尿病患者（IWGDF 风险 2–3 级）；GRADE 指南",
+    "scenario": [
+      "diabetic_foot",
+      "prevention",
+      "guideline",
+      "repeat_monitoring"
+    ],
+    "verified_excerpt": "IWGDF 2023 预防指南推荐 7：对中/高危（2–3 级）患者，可考虑指导其每日 1 次自我监测足部皮温，以早期发现炎症、预防首次或复发足底溃疡；若左右足对应部位温差 >2.2°C（4.0°F）且连续两天出现，应减少行走活动并就诊。有条件推荐（Conditional），中等确定性证据（Moderate）。",
+    "threshold": {
+      "metric": "contralateral_site_delta",
+      "operator": ">",
+      "value_c": 2.2
+    },
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37302121/",
+    "review_status": "project_verified",
+    "reviewed_at": "2026-11-27"
+  },
+  {
+    "evidence_id": "E009",
+    "title": "Wound Bed Temperature has Potential to Indicate Infection Status: A Cross-Sectional Study",
+    "year": 2025,
+    "type": "cross_sectional",
+    "population": "267 例慢性创口患者（268 个创口；80% 为糖尿病足溃疡，91% 患糖尿病），FLIR One Pro 手机热像仪",
+    "scenario": [
+      "wound_bed",
+      "infection_screening",
+      "absolute_temperature",
+      "single_point_measurement"
+    ],
+    "verified_excerpt": "伤口中心温度与全创面平均温度强相关（R²=0.977；Bland–Altman 平均差 0.077°C，一致性界限 −1.20~1.35°C），支持单点测温的代表性；创口均温与创缘外 1 cm 皮温之差的绝对值与临床感染判断呈弱-中等相关（Pearson=0.32）；17% 创口临床感染状态不明确，是热成像辅助的重点场景。未给出通用诊断界值，不能替代临床评估。",
+    "threshold": null,
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12315627/",
+    "review_status": "project_verified",
+    "reviewed_at": "2026-11-27"
+  },
+  {
+    "evidence_id": "E010",
+    "title": "A Comprehensive Scoping Review on the Use of Point-Of-Care Infrared Thermography Devices for Assessing Various Wound Types",
+    "year": 2025,
+    "type": "scoping_review",
+    "population": "76 项研究（2010–2024）：烧伤 16、手术切口 16、糖尿病足 13、压力性损伤 10、其他下肢创口 12、混合 7、其他 2",
+    "scenario": [
+      "device_review",
+      "infection_screening",
+      "wound_bed",
+      "burn",
+      "surgical_site_infection"
+    ],
+    "verified_excerpt": "范围综述：温度模式因创口类型而异——烧伤 ΔT 0.6°C 提示 14 天内愈合、全层烧伤比正常皮肤低约 2.3°C；DFU 温差 3°F（≈1.67°C）提示感染；混合创口 ΔT 1.1–1.2°C 为正常愈合、1.5–2.3°C 提示炎症、4–5°C 提示感染（Chanmugam 等）；手术切口温度骤降 >2°C 提示 SSI/愈合障碍。设备以便携/手机附件式为主。证据局限：样本小、多为回顾性、忽视肤色差异；按范围综述方法未做质量评级，各阈值不能跨创口类型混用。",
+    "threshold": null,
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12358192/",
+    "review_status": "project_verified",
+    "reviewed_at": "2026-11-27"
+  },
+  {
+    "evidence_id": "E011",
+    "title": "Skin Surface Temperatures Measured by Thermal Imaging Aid in the Diagnosis of Cellulitis",
+    "year": 2018,
+    "type": "diagnostic_accuracy",
+    "population": "急诊拟诊蜂窝织炎成人 73 例（72 例分析：40 例建模、32 例验证），FLIR One 测双侧对应部位最高皮温",
+    "scenario": [
+      "cellulitis",
+      "thermal_asymmetry",
+      "infection_screening"
+    ],
+    "verified_excerpt": "蜂窝织炎组患侧-健侧最高皮温差 3.7°C（95%CI 2.7–4.8），假性蜂窝织炎组仅 0.2°C；温差 ≥0.47°C 阈值敏感度 96.6%、特异度 45.5%，AUC 0.857；验证队列敏感度 100%、特异度 50%、NPV 100%。高敏感低特异，适合辅助排除而非确诊；阈值来自下肢蜂窝织炎场景，不能外推为创口 ΔT 分级界值。",
+    "threshold": {
+      "metric": "affected_contralateral_delta",
+      "operator": ">=",
+      "value_c": 0.47
+    },
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28951240/",
+    "review_status": "project_verified",
+    "reviewed_at": "2026-11-27"
+  },
+  {
+    "evidence_id": "E012",
+    "title": "The surgical wound in infrared: thermographic profiles and early stage test-accuracy to predict surgical site infection in obese women during the first 30 days after caesarean section",
+    "year": 2019,
+    "type": "prospective_cohort",
+    "population": "50 例肥胖剖宫产产妇（BMI 30.1–43.9），术后第 2 天院内及第 7/15/30 天居家热像；SSI 14/50（28%）",
+    "scenario": [
+      "surgical_site_infection",
+      "thermal_asymmetry",
+      "repeat_monitoring"
+    ],
+    "verified_excerpt": "伤口温度持续高于腹部约 1.5°C；伤口-腹部温差每增大 1°C，SSI 风险 OR 2.25（术后第 2 天，95%CI 1.07–5.15）和 2.45（第 7 天，1.13–5.29）；第 7 天温差 AUROC 0.687，截点 0.85°C 时敏感度 92.9%、特异度 39.4%。样本小、SSI 以全科医生抗生素处方为判定依据，外推需谨慎；支持术后连续趋势监测而非单次读数。",
+    "threshold": null,
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6323776/",
+    "review_status": "project_verified",
+    "reviewed_at": "2026-11-27"
+  },
+  {
+    "evidence_id": "E013",
+    "title": "医用红外线热成像技术在临床医学中应用的中国专家共识（2022版）",
+    "year": 2022,
+    "type": "expert_consensus",
+    "population": "中华疼痛学杂志 2022 年 18 卷 4 期；面向临床各科室的医用红外热成像应用共识（以疼痛评估为主）",
+    "scenario": [
+      "measurement_standard",
+      "clinical_application"
+    ],
+    "verified_excerpt": "共识指出医用红外热成像可敏感、及时发现体表微小温度变化，提示软组织、脏器、血管及神经功能状态；含检查要求章节，并对温度异常升高/降低给出分析框架。注意：该共识以疼痛评估为主，并非创口测温专用规范；全文未公开获取，发射率、环境温湿度、测温距离等具体参数未核实，不宜作为创口测温参数的直接依据。",
+    "threshold": null,
+    "source_url": "https://www.sinomed.ac.cn/article.do?ui=2022476781",
+    "review_status": "abstract_verified",
+    "reviewed_at": "2026-11-27"
+  }
+]

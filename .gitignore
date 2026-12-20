@@ -1,0 +1,42 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# 大体积可选模型权重（超过 GitHub 100 MB 单文件限制，可按需从 rembg releases 下载）
+app/weights/u2net.onnx
+app/weights/u2net_human_seg.onnx
+
+# 临时抓包缓存与运行时采集输出
+data/nope.bin
+data/probe.log
+data/ff.log
+data/captures/
+data/records*.csv
+data/records_meta.json
+data/wound_archive.db
+data/wound_archive.db-wal
+data/wound_archive.db-shm
+data/live_config.json
+data/assistant_config.json
+data/reports/
+data/probe_output/
+dsh-plugin/data/wound_archive.db
+dsh-plugin/data/wound_archive.db-wal
+dsh-plugin/data/wound_archive.db-shm
+dsh-plugin/data/probe_output/
+dsh-plugin/reports/*.html
+
+# 个人汇报材料、文档、本地日志与环境变量
+报告输出/
+检测存档/
+progress.txt
+*.pptx
+*.ppt
+*.docx
+*.doc
+*.pdf
+*.xlsx
+.env
+.env.*
+data/stream.mjpg
